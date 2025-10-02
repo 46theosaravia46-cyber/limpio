@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gantz System - Projects</title>
+
+<!-- Importamos la fuente Orbitron desde Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Importamos Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Conectamos con el archivo CSS propio de esta página -->
+  <link rel="stylesheet" href="css/cards.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <!-- Logo o nombre del sistema, vuelve al inicio -->
+        <a class="navbar-brand" href="index.html">GANTZ SYSTEM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú de navegación -->
+        <div class="collapse navbar-collapse" id="nav2">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="cards.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <h2 class="mb-4">Misiones y Proyectos</h2>
+
+     <!-- Grid de Bootstrap con 3 columnas -->
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="assets/img/mision1.webp" class="card-img-top" alt="Misión Estudiante">
+          <div class="card-body">
+            <h5 class="card-title">Misión Estudiante</h5>
+            <p class="card-text">Completa tus tareas y lecciones semanales para recibir puntos Gantz.</p>
+            <a href="#" class="btn btn-dark">Aceptar misión</a>
+          </div>
+        </div>
+      </div>
+
+       <!-- Tarjeta 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100">
+          <img src="assets/img/Manga-Gantz-11-320.webp" class="card-img-top" alt="Misión Personal">
+          <div class="card-body">
+            <h5 class="card-title">Misión Personal</h5>
+            <p class="card-text">Missión orientada a objetivos personales (ej: deporte, lectura).</p>
+            <a href="#" class="btn btn-dark">Aceptar misión</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+    <!-- Pie de página -->
+  <footer class="bg-dark text-light text-center p-3">
+    <small>© 2025 Gantz System</small>
+  </footer>
+
+    <!-- Script de Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

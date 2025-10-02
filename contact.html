@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gantz System - Contact</title>
+
+  <!-- Fuente Orbitron -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header>
+    <nav class="nav-contact">
+      <a href="index.html">Home</a> |
+      <a href="cards.html">Projects</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  
+  <!-- Contenido principal -->
+  <main class="container">
+    <h2>Registro - Conviértete en Gantzer</h2>
+
+    
+    <!-- Formulario de registro -->
+    <form id="registroForm" action="index.html" method="get" novalidate>
+          
+      <!-- Campo de nombre -->
+      <div class="field">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+      </div>
+
+      <!-- Campo de email -->
+      <div class="field">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+      </div>
+
+   
+    <!-- Campo de teléfono -->
+      <div class="field">
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="+54 9 11 1234 5678" required>
+      </div>
+
+   <!-- Campo de comentario -->
+      <div class="field">
+        <label for="comentario">Comentario / Objetivo</label>
+        <textarea id="comentario" name="comentario" rows="4" placeholder="¿Para qué te registrás? (estudio, fitness, trabajo...)" required></textarea>
+      </div>
+
+         <!-- Select de tipo de registro -->
+      <div class="field">
+        <label for="tipo">¿Para qué te registrás?</label>
+        <select id="tipo" name="tipo" required>
+          <option value="" disabled selected>Seleccioná una opción</option>
+          <option value="estudiante">Estudiante</option>
+          <option value="personal">Desarrollo personal</option>
+          <option value="pro">Profesional / Trabajo</option>
+        </select>
+      </div>
+
+   
+      <!-- Radios de frecuencia -->
+      <fieldset class="field">
+        <legend>¿Con qué frecuencia querés recibir misiones?</legend>
+        <label><input type="radio" name="freq" value="diaria" required> Diaria</label>
+        <label><input type="radio" name="freq" value="semanal"> Semanal</label>
+        <label><input type="radio" name="freq" value="mensual"> Mensual</label>
+      </fieldset>
+
+<!-- Checkbox de términos -->
+      <div class="field">
+        <label class="inline">
+          <input type="checkbox" id="terminos" name="terminos" required>
+          Acepto términos y condiciones
+        </label>
+      </div>
+
+      
+      <!-- Botones del formulario -->
+      <div class="actions">
+        <input type="reset" value="Limpiar" class="btn-reset">
+        <input type="submit" value="Registrarme" class="btn-submit">
+      </div>
+    </form>
+  </main>
+
+  <footer class="text-center p-3">© 2025 Gantz System</footer>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* Variables globales para colores */
+:root {
+  --bg-dark: #0b0b0f;
+  --accent: #00ffc6;
+  --muted: #a8a8a8;
+}
+
+/* Reseteo de box-sizing */
+* { box-sizing: border-box; }
+
+/* Estilos generales del body */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(180deg, #05050a 0%, #0f0f18 100%);
+  color: #fff;
+}
+
+/* Marca/logo de navbar */
+.navbar-brand { font-weight:700; letter-spacing:1px; }
+/* Links del navbar */
+.nav-link { color: #cfcfcf !important; }
+
+
+
+/* Sección hero (pantalla principal) */
+.hero {
+  position: relative;
+  height: 100vh; 
+  overflow: hidden;
+}
+
+/* Video de fondo en hero */
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: -1;  /* queda detrás del texto */
+}
+
+/* Texto encima del hero */
+.hero-text {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  top: 40%;
+}
+
+
+
+/* Hero en forma de grid */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 2.5rem 1rem;
+  align-items: center;
+  text-align: center;
+}
+.hero-title { font-size: 2.5rem; margin-bottom: .5rem; color: var(--accent); }
+.hero-sub { color: #cfcfcf; margin-bottom: 1rem; }
+
+.hero-media { display: flex; justify-content:center; }
+video.container{
+    width: 80vw;
+    max-width:  1400px;
+    height: 33vh;
+    max-height: 480px;
+    margin: 0 auto;
+    position: relative;
+
+}
+
+ 
+
+/* Sección introductoria */
+.intro { padding: 2rem 1rem; max-width: 900px; margin: 0 auto; color: var(--muted); }
+
+/* Texto pequeño del footer */
+.site-footer small { color: #9a9a9a; }
+
+/* --- Responsive --- */
+@media (min-width: 768px) {
+  .hero { grid-template-columns: 1fr 1fr; text-align: left; align-items: center; padding: 4rem 2rem; }
+  .hero-inner { padding-left: 2rem; }
+  .hero-media { justify-content:flex-end; padding-right: 2rem; }
+  .hero-title { font-size: 3.2rem; }
+}
